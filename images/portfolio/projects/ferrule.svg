@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="675" viewBox="0 0 1200 675">
+  <title>Ferrule · Flutter + Rust</title>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#faf0d9"/><stop offset="1" stop-color="#e5d6b8"/>
+    </linearGradient>
+    <linearGradient id="brass">
+      <stop stop-color="#91552e"/><stop offset=".13" stop-color="#e2a561"/>
+      <stop offset=".29" stop-color="#fff0a6"/><stop offset=".48" stop-color="#d99652"/>
+      <stop offset=".74" stop-color="#ac6137"/><stop offset=".9" stop-color="#e0a25d"/>
+      <stop offset="1" stop-color="#8c4d29"/>
+    </linearGradient>
+    <linearGradient id="jade" x2=".9" y2="1">
+      <stop stop-color="#93c5b2"/><stop offset="1" stop-color="#296557"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2="1" y2=".4">
+      <stop stop-color="#377263"/><stop offset=".49" stop-color="#21534b"/>
+      <stop offset=".51" stop-color="#193f3c"/><stop offset="1" stop-color="#112f2b"/>
+    </linearGradient>
+    <pattern id="grid" width="76" height="38" patternUnits="userSpaceOnUse">
+      <path d="M0 19 38 0l38 19-38 19Z" fill="none" stroke="#8f825d" stroke-opacity=".17"/>
+    </pattern>
+    <pattern id="ribs" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M2 0v10" stroke="#704422" stroke-width="3" opacity=".52"/>
+    </pattern>
+    <g id="bolt" stroke="#513f29" stroke-width="2">
+      <ellipse cy="4" rx="14" ry="8" fill="url(#brass)"/>
+      <ellipse rx="14" ry="8" fill="#ffe6a0"/>
+      <path d="M-9 3 9-3" stroke-width="3"/>
+    </g>
+    <g id="plate" stroke-linejoin="round" stroke-width="3">
+      <path d="M-245-4v29q0 9 14 16l204 102q27 13 54 0L231 41q14-7 14-16V-4Z" fill="url(#enamel)" stroke="#16332e"/>
+      <path d="M-245-4q0-8 14-15l204-102q27-13 54 0L231-19q28 15 0 30L27 113q-27 13-54 0L-231 11q-14-7-14-15Z" fill="url(#jade)" stroke="#24483d"/>
+      <path d="m-216-4 216-108L216-4 0 104Z" stroke="#f6d98e" stroke-width="2" fill="none"/>
+      <use xlink:href="#bolt" x="-183" y="-4"/><use xlink:href="#bolt" x="183" y="-4"/>
+      <use xlink:href="#bolt" y="-94"/><use xlink:href="#bolt" y="86"/>
+      <path d="M-229 26-22 130q22 10 44 0L229 26" fill="none" stroke="#dfa761" stroke-width="2"/>
+      <path d="M-150 61v17m15-10v17m15-10v17m15-10v17m15-10v17m15-10v17M150 61v17m-15-10v17m-15-10v17m-15-10v17m-15-10v17m-15-10v17" stroke="#eaba6d" stroke-width="6"/>
+    </g>
+    <g id="ring" stroke="#674328" stroke-width="3">
+      <path d="M-111 0v23a111 54 0 0 0 222 0V0Z" fill="url(#brass)"/>
+      <ellipse rx="111" ry="54" fill="#eab975"/>
+      <ellipse rx="86" ry="41" fill="#7f4e31"/>
+      <path d="M-102 10a105 50 0 0 0 204 0" stroke="#ffde9f" fill="none"/>
+    </g>
+    <g id="circuit" fill="none" stroke="#af8653" stroke-width="3">
+      <path d="M0 0 153-76l75 37 128-64m-200 43 72 36 101-50m-119 75 122-61 62 31"/>
+      <circle r="7"/><circle cx="156" cy="-60" r="5"/><circle cx="210" cy="1" r="7"/>
+    </g>
+  </defs>
+  <rect width="1200" height="675" fill="url(#paper)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <g opacity=".74">
+    <use xlink:href="#circuit" x="324" y="551"/>
+    <use xlink:href="#circuit" transform="translate(680 120) rotate(180)"/>
+    <use xlink:href="#circuit" x="982" y="338"/>
+    <use xlink:href="#circuit" x="921" y="571"/>
+  </g>
+  <g transform="translate(836 0)">
+    <path d="m-286 538 229-113 325 101L15 648Z" fill="#86673f" opacity=".22"/>
+    <use xlink:href="#plate" y="475"/>
+    <use xlink:href="#ring" y="451"/>
+    <path d="M-85 258v193a85 40 0 0 0 170 0V258Z" fill="url(#brass)" stroke="#63442f" stroke-width="3"/>
+    <path d="M-85 327v82a85 40 0 0 0 170 0v-82a85 40 0 0 1-170 0Z" fill="url(#ribs)" stroke="#754528" stroke-width="3"/>
+    <use xlink:href="#ring" y="281"/>
+    <use xlink:href="#plate" y="176"/>
+    <use xlink:href="#ring" y="151"/>
+    <ellipse cy="151" rx="81" ry="38" fill="#173f38"/>
+    <path d="m-27 137-21 14 21 14m16 4 22-36m16 4 21 14-21 14" fill="none" stroke="#ffe5a4" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+  <g fill="#183e36">
+    <text x="84" y="347" font-family="Georgia,serif" font-size="133" font-weight="bold" letter-spacing="-6">Ferrule</text>
+    <path d="M94 388h72" stroke="#b37645" stroke-width="5"/>
+    <text x="92" y="449" font-family="monospace" font-size="35" letter-spacing="2">Flutter + Rust</text>
+  </g>
+</svg>
