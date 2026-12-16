@@ -140,39 +140,38 @@ HTML · CSS · JavaScript · Cloudflare Pages
 
 ## 03 업무 프로젝트
 
-### SWAP
+### b;eat · 달콤커피
 
-**더스윙 · iOS 개발**
+**다날 F&B · 비트코퍼레이션 · iOS 리드**
 
-전기자전거와 오토바이 구독 앱에서 BLE로 기기와 직접 통신하는 기능을 구현했습니다. CocoaPods 의존성을 제거하고 모듈 구조를 단순화했습니다. AI를 활용해 앱이 비정상 종료될 수 있는 코드를 찾아 수정했습니다.
-
-**Crashlytics 지표 96% → 99.8%**
+로봇 카페 b;eat의 네이티브 앱과 하이브리드 앱 개발을 이끌고, 달콤커피 주문 앱을 개발했습니다. 주문 상태를 실시간으로 표시하고 무인 매장의 안내 디스플레이 개발에도 참여했습니다.
 
 <p align="center">
-  <img src="images/portfolio/swap-1.webp" width="20%" alt="전기자전거 구독 상품 선택">
-  <img src="images/portfolio/swap-2.webp" width="20%" alt="구독할 수 있는 자전거 모델">
-  <img src="images/portfolio/swap-3.webp" width="20%" alt="구독 중인 자전거 관리">
-  <img src="images/portfolio/swap-4.webp" width="20%" alt="지도에서 내 자전거 찾기">
+  <img src="images/portfolio/beat-pickup.webp" width="20%" alt="b;eat의 주문 진행 상태와 픽업 번호">
+  <img src="images/portfolio/beat.webp" width="19%" alt="b;eat의 추천 메뉴와 최근 주문">
+  <img src="images/portfolio/dalkomm.webp" width="21%" alt="달콤커피의 멤버십과 주변 매장">
+  <img src="images/portfolio/dalkomm-menu.webp" width="21%" alt="달콤커피의 주문 내역과 쿠폰, 적립카드 메뉴">
 </p>
 
-SwiftUI · BLE · Tuist · Fastlane · GitHub Actions
+UIKit · Storyboard · XIB · MVVM · ODROID
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>b;eat · 달콤커피</h3>
+      <h3>SWAP</h3>
       <p align="center">
-        <img src="images/portfolio/beat-pickup.webp" width="30%" alt="b;eat의 주문 진행 상태와 픽업 번호">
-        <img src="images/portfolio/dalkomm.webp" width="30%" alt="달콤커피의 멤버십과 주변 매장">
+        <img src="images/portfolio/swap-1.webp" width="28%" alt="전기자전거 구독 상품 선택">
+        <img src="images/portfolio/swap-2.webp" width="28%" alt="구독할 수 있는 자전거 모델">
       </p>
-      <p><strong>다날 F&amp;B · 비트코퍼레이션 · iOS 리드</strong></p>
-      <p>로봇 카페 b;eat의 네이티브 앱과 하이브리드 앱 개발을 이끌고, 달콤커피 주문 앱을 개발했습니다. 주문 상태를 실시간으로 표시하고 무인 매장의 안내 디스플레이 개발에도 참여했습니다.</p>
-      <p><sub>UIKit · Storyboard · XIB · MVVM · ODROID</sub></p>
+      <p><strong>더스윙 · iOS 개발</strong></p>
+      <p>전기자전거와 오토바이 구독 앱에서 BLE로 기기와 직접 통신하는 기능을 구현했습니다. CocoaPods 의존성을 제거하고 모듈 구조를 단순화했습니다. AI를 활용해 앱이 비정상 종료될 수 있는 코드를 찾아 수정했습니다.</p>
+      <p><strong>Crashlytics 지표 96% → 99.8%</strong></p>
+      <p><sub>SwiftUI · BLE · Tuist · Fastlane · GitHub Actions</sub></p>
       <details>
-        <summary>추천 메뉴와 쿠폰 2장 보기</summary>
+        <summary>구독 관리와 자전거 찾기 2장 보기</summary>
         <p align="center">
-          <img src="images/portfolio/beat.webp" width="47%" alt="b;eat의 추천 메뉴와 최근 주문">
-          <img src="images/portfolio/dalkomm-menu.webp" width="47%" alt="달콤커피의 주문 내역과 쿠폰, 적립카드 메뉴">
+          <img src="images/portfolio/swap-3.webp" width="47%" alt="구독 중인 자전거 관리">
+          <img src="images/portfolio/swap-4.webp" width="47%" alt="지도에서 내 자전거 찾기">
         </p>
       </details>
     </td>
