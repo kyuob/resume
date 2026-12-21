@@ -80,14 +80,14 @@ HTML · CSS · JavaScript · Cloudflare Pages
     <td width="50%" valign="top">
       <h3><a href="https://kyuob.com/games/">게임 ↗</a></h3>
       <p align="center">
-        <img src="images/portfolio/projects/games.webp" width="100%" alt="KYUOB 게임 네 편의 주인공들">
+        <img src="images/portfolio/projects/games.webp" width="100%" alt="분실물 보관함의 휴대폰과 카메라, 아르카나 카드, 릴 팩토리 고양이와 릴 디펜스 수호자">
       </p>
       <p><strong>혼자 또는 최대 네 명이 함께하는 웹게임</strong></p>
-      <p><a href="https://kyuob.com/night-shift/">야근기록실</a>에서는 동료와 단서를 모아 탈출하고, <a href="https://kyuob.com/hex-tale/">아르카나 모험관</a>에서는 카드를 골라 전투를 진행합니다. <a href="https://kyuob.com/reel-factory-hd/">릴 팩토리 HD</a>는 자동 전투 게임이고, <a href="https://kyuob.com/reel-td/">릴 디펜스</a>는 동료와 공방을 지키는 협동 게임입니다.</p>
+      <p><a href="https://kyuob.com/lost-box/">분실물 보관함</a>에서는 잃어버린 휴대폰과 카메라에 남은 기록을 살펴 사건을 풉니다. 어떤 단서를 찾고 누구에게 연락하느냐에 따라 결말이 달라집니다. <a href="https://kyuob.com/hex-tale/">아르카나 모험관</a>에서는 카드를 골라 전투를 진행합니다. <a href="https://kyuob.com/reel-factory-hd/">릴 팩토리 HD</a>는 자동 전투 게임이고, <a href="https://kyuob.com/reel-td/">릴 디펜스</a>는 동료와 공방을 지키는 협동 게임입니다.</p>
       <details>
         <summary>게임별 표지 4장 보기</summary>
         <p align="center">
-          <img src="images/portfolio/projects/night.webp" width="100%" alt="야근기록실 · 불 꺼진 별관을 조사하는 두 사람">
+          <img src="images/portfolio/projects/lost-box.webp" width="100%" alt="분실물 보관함 · 비 오는 밤 편의점 계산대에 남겨진 휴대폰">
           <img src="images/portfolio/projects/arcana.webp" width="100%" alt="아르카나 모험관 · 네 가지 이야기 카드">
           <img src="images/portfolio/projects/factory.webp" width="100%" alt="릴 팩토리 HD · 공방의 고양이들">
           <img src="images/portfolio/projects/defense.webp" width="100%" alt="릴 디펜스 · 공방 연합의 수호자들">
