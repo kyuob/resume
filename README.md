@@ -80,7 +80,7 @@ HTML · CSS · JavaScript · Cloudflare Pages
     <td width="50%" valign="top">
       <h3><a href="https://kyuob.com/games/">게임 ↗</a></h3>
       <p align="center">
-        <img src="images/portfolio/projects/games.webp" width="100%" alt="분실물 보관함의 휴대폰과 카메라, 아르카나 카드, 릴 팩토리 고양이와 릴 디펜스 수호자">
+        <img src="images/portfolio/projects/games-29841c9a.webp" width="100%" alt="분실물 보관함의 휴대폰과 카메라, 아르카나 카드, 릴 팩토리 고양이와 릴 디펜스 수호자">
       </p>
       <p><strong>혼자 또는 최대 네 명이 함께하는 웹게임</strong></p>
       <p><a href="https://kyuob.com/lost-box/">분실물 보관함</a>에서는 잃어버린 휴대폰과 카메라에 남은 기록을 살펴 사건을 풉니다. 어떤 단서를 찾고 누구에게 연락하느냐에 따라 결말이 달라집니다. <a href="https://kyuob.com/hex-tale/">아르카나 모험관</a>에서는 카드를 골라 전투를 진행합니다. <a href="https://kyuob.com/reel-factory-hd/">릴 팩토리 HD</a>는 자동 전투 게임이고, <a href="https://kyuob.com/reel-td/">릴 디펜스</a>는 동료와 공방을 지키는 협동 게임입니다.</p>
