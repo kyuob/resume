@@ -115,8 +115,8 @@ HTML · CSS · JavaScript · Cloudflare Pages
         <img src="images/portfolio/projects/cozy.webp" width="100%" alt="햇살이 드는 온실 뷔페 테마">
       </p>
       <p><strong>AI 코딩 에이전트 대시보드</strong></p>
-      <p>Claude Code, Codex CLI, Antigravity CLI의 작업 상태를 미니어처 공간에서 일하는 동물들의 움직임으로 보여 줍니다. macOS 메뉴 막대에서 진행 상황과 변경 파일, 빌드·테스트 결과를 확인할 수 있습니다.</p>
-      <p><sub>TypeScript · Bun · Three.js · WebGL · MIT</sub></p>
+      <p>Claude Code, Codex CLI, Antigravity CLI의 작업 상태를 미니어처 공간에서 일하는 동물들의 움직임으로 보여 줍니다. 대시보드에서 진행 상황과 변경 파일, 빌드·테스트 결과를 확인할 수 있습니다. macOS와 Windows용으로 개발했으며, Windows 버전은 Microsoft Store에 정식 출시했습니다.</p>
+      <p><sub>TypeScript · Bun · Three.js · WebGL · C# · .NET · WPF · MIT</sub></p>
       <details>
         <summary>메뉴 막대와 테마 3장 보기</summary>
         <p align="center">
