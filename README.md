@@ -110,13 +110,14 @@ HTML · CSS · JavaScript · Cloudflare Pages
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/kyuob/cozy-harness">Cozy Harness ↗</a></h3>
+      <h3><a href="https://github.com/kyuob/cozy-harness">Cozy Harness ↗</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/cozy-harness">npm ↗</a></h3>
       <p align="center">
         <img src="images/portfolio/projects/cozy.webp" width="100%" alt="햇살이 드는 온실 뷔페 테마">
       </p>
       <p><strong>AI 코딩 에이전트 대시보드</strong></p>
-      <p>Claude Code, Codex CLI, Antigravity CLI의 작업 상태를 미니어처 공간에서 일하는 동물들의 움직임으로 보여 줍니다. 대시보드에서 진행 상황과 변경 파일, 빌드·테스트 결과를 확인할 수 있습니다. macOS와 Windows용으로 개발했으며, Windows 버전은 Microsoft Store에 정식 출시했습니다.</p>
-      <p><sub>TypeScript · Bun · Three.js · WebGL · C# · .NET · WPF · MIT</sub></p>
+      <p>Claude Code, Codex CLI, Antigravity CLI의 작업 상태를 디오라마 속 동물들의 움직임으로 보여 줍니다. 대시보드에서 변경 파일과 빌드·테스트 결과를 확인할 수 있습니다. macOS, Windows, Linux용 앱을 개발하고 Windows 버전은 Microsoft Store에 출시했습니다. 브라우저용 디오라마의 첫 정식 버전(1.1.4)을 npm에 배포했습니다.</p>
+      <p><sub>Bun 1.2 이상</sub> &nbsp; <code>bunx cozy-harness</code></p>
+      <p><sub>TypeScript · Bun · Three.js · WebGL · Swift · C# · .NET · WPF · Python · GTK4 · MIT</sub></p>
       <details>
         <summary>메뉴 막대와 테마 3장 보기</summary>
         <p align="center">
